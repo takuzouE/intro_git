@@ -2,3 +2,5 @@
 ３
 ３－３　変更
 ３－４　add commit
+３－５　rm
+３－６　git status
